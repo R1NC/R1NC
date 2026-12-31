@@ -1,1 +1,1 @@
-![cicirello/user-statistician](images/userstats.svg)
+![cicirello/user-statistician](profile-3d-contrib/profile-gitblock.svg)
